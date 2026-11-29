@@ -3,7 +3,7 @@
 # of homebrew-tap's tests.yml. validate.yml checks the manifest's fields; this
 # checks that `scoop install vericto/vericto` actually works.
 #
-# bucket/vericto.json is written by the vericto/vericto-cli release workflow
+# bucket/vericto.json is written by the vericto/cli release workflow
 # (.github/workflows/scoop-publish.yml there). Until the first one lands, the
 # job passes with a notice.
 #
