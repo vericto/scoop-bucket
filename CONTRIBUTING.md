@@ -1,7 +1,7 @@
 # Contributing to the Vericto Scoop bucket
 
 Thanks for your interest in the Vericto Scoop bucket. This repository only
-packages the [Vericto CLI](https://github.com/vericto/vericto-cli) for
+packages the [Vericto CLI](https://github.com/vericto/cli) for
 [Scoop](https://scoop.sh); its files are under the
 [Apache License 2.0](LICENSE).
 
@@ -24,10 +24,10 @@ What does not:
   (`windows/package.js scoop`) and pushed here by its `scoop-publish` job, which
   waits for approval of the CLI repository's `prod` environment. Do not edit it
   by hand: the next release replaces it. A fix to the manifest belongs in
-  [vericto/vericto-cli](https://github.com/vericto/vericto-cli), in
+  [vericto/cli](https://github.com/vericto/cli), in
   `windows/package.js` or `.github/workflows/scoop-publish.yml`.
 - **The CLI itself** (flags, output, exit codes) →
-  [vericto-cli issues](https://github.com/vericto/vericto-cli/issues/new/choose).
+  [vericto-cli issues](https://github.com/vericto/cli/issues/new/choose).
 
 A problem that only shows up through Scoop (an install, hash or upgrade
 failure) can be opened here as an issue.
@@ -60,9 +60,9 @@ disabled.
 ## Releases
 
 This repository has no releases or changelog of its own. Each
-[vericto-cli release](https://github.com/vericto/vericto-cli/releases) from
+[vericto-cli release](https://github.com/vericto/cli/releases) from
 1.11.0 publishes the new manifest to `main` here; its changes are in the CLI's
-[CHANGELOG](https://github.com/vericto/vericto-cli/blob/main/CHANGELOG.md).
+[CHANGELOG](https://github.com/vericto/cli/blob/main/CHANGELOG.md).
 
 ## Reporting security issues
 
@@ -74,7 +74,7 @@ or email [security@vericto.com](mailto:security@vericto.com).
 The files in this repository are under the [Apache License 2.0](LICENSE). The
 Vericto CLI that the manifest installs is a separate program, licensed by
 version. From 2.0.0 it is open source under the [GNU Affero General Public
-License, version 3 only](https://github.com/vericto/vericto-cli/blob/main/LICENSE)
+License, version 3 only](https://github.com/vericto/cli/blob/main/LICENSE)
 (`AGPL-3.0-only`), and free to use in production, including commercially; a
 commercial license from Vericto S.A.S.
 ([legal@vericto.com](mailto:legal@vericto.com)) is available for closed or
@@ -83,6 +83,6 @@ Version 1.1, ALv2 Future License (`FSL-1.1-ALv2`). The manifest's `license`
 field says which: vericto-cli's release generates it, so it reads
 `FSL-1.1-ALv2` in the 1.13.3 manifest and `AGPL-3.0-only` from the 2.0.0
 manifest on. See the CLI's
-[LICENSING.md](https://github.com/vericto/vericto-cli/blob/main/LICENSING.md).
+[LICENSING.md](https://github.com/vericto/cli/blob/main/LICENSING.md).
 The licenses grant no right to the Vericto name or logo; see
 [TRADEMARKS.md](TRADEMARKS.md).
